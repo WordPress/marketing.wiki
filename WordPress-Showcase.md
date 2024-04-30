@@ -11,13 +11,13 @@ Whether you would like to practice showcase moderation, share your copywriting s
 
 1.  New Showcase submissions are periodically synced to a Google sheet by a Showcase admin.
 2.  Approved contributors review submissions, based on the submission guidelines, and create [Github issues](https://github.com/WordPress/Marketing-Team/labels/showcase) for those that meet the submission criteria.
-3.  Contributors write the Showcase entry description and share it in the [GitHub issue](https://github.com/WordPress/Marketing-Team/labels/showcase).
-4.  Contributors add the necessary screenshots to the [GitHub issue](https://github.com/WordPress/Marketing-Team/labels/showcase).
+3.  Contributors write the Showcase entry description and share it in the [GitHub issues](https://github.com/WordPress/Marketing-Team/labels/showcase).
+4.  Contributors add the necessary screenshots to the [GitHub issues](https://github.com/WordPress/Marketing-Team/labels/showcase).
 5.  Showcase admins publish the content to the Showcase.
 
 ### Moderating submissions
 
-New Showcase submissions are periodically synced to this [Google sheet](https://docs.google.com/spreadsheets/d/1keMLCjns03DJ9nMTd0E9YSL-I9qFHYLGm_RCRlypY-0/edit#gid=688108543) by a Showcase admin (currently @eidolonnight @ndiego @laurlittle). If you would like to help moderate submissions, please request access in the [#marketing Slack](https://wordpress.slack.com/archives/C0GKJ7TFA).
+New Showcase submissions are periodically synced to this [Google sheet](https://docs.google.com/spreadsheets/d/1keMLCjns03DJ9nMTd0E9YSL-I9qFHYLGm_RCRlypY-0/edit#gid=688108543) by a Showcase admin (currently @eidolonnight @ndiego @laurlittle). If you would like to help moderate submissions, please request access from one of these admins.
 
 With access, you will be reviewing sites based on the guidelines included in the [submission form](https://wordpress.org/showcase/submit-a-wordpress-site/). Blogs and websites powered by WordPress that make it into the Showcase are typically doing one or more of the following:
 
