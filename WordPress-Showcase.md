@@ -64,7 +64,7 @@ Showcase submissions needing copy are labeled as ["needs images" in GitHub](htt
 Open source thrives on connections. The following are regular contributors to this project. Tag them if you have questions or need help.
 
 * @eidolonnight
-* @thetinyl (@laurlittle on Make Making WordPress Slack)
+* @thetinyl (@laurlittle on Making WordPress Slack)
 
 ## Resources
 
