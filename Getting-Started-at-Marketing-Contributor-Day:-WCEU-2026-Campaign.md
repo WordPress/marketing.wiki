@@ -59,11 +59,9 @@ Brainstorm or draft social posts for WCEU channels. Focus areas:
 
 Good fit for: social strategists, meme creators, short-form writers, visual thinkers
 
-Resources:
+## 3. Share your files
 
-* [[Social Media Guidelines](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
-* [[Sample Posts from WCA](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
-* [[Canva Templates (Coming Soon)](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
+Put your assets in this folder (just make sure it's publicly accessible): https://drive.google.com/drive/folders/1BhMydE8TS33CrlXyJUkPm5zyTIfWV6Bz
 
 ---
 
