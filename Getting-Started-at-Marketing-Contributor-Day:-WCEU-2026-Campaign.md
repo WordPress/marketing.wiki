@@ -47,15 +47,9 @@ Help us plan, write, or refine email campaigns for:
 
 Good fit for: copywriters, CRM/email marketers, storytellers
 
-Resources:
-
-* [[WCEU Brand Style Guide](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
-* [[Past WCA Email Campaign Examples](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
-* [[Audience Personas (Coming Soon)](https://chatgpt.com/c/6841439c-96fc-8012-a83c-a9fe98dc25e7#)](#)
-
 ---
 
-### 2. 📱 Social Squad
+### 2. Social Squad
 
 Brainstorm or draft social posts for WCEU channels. Focus areas:
 
